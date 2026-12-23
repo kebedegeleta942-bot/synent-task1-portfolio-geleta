@@ -1,0 +1,20 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "description": "Synent Technologies Web Development Internship, Task 1. A single-page portfolio built with HTML and CSS only (no JavaScript).",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "npx --yes vite --open"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kebedegeleta942-bot/synent-task1-portfolio-geleta.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/kebedegeleta942-bot/synent-task1-portfolio-geleta/issues"
+  },
+  "homepage": "https://github.com/kebedegeleta942-bot/synent-task1-portfolio-geleta#readme"
+}
