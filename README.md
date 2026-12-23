@@ -3,7 +3,7 @@
 Synent Technologies Web Development Internship, Task 1. A single-page portfolio built with HTML and CSS only (no JavaScript).
 
 ## Sections
-Header (name and title), About Me, Skills, Projects, Journey, Contact.
+Header (name and title), About Me, Skills, Projects, Education, Contact.
 
 ## Features
 - Responsive layout with a mobile menu
