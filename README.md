@@ -15,6 +15,7 @@ Developed as **Task 1 — Personal Portfolio Website** for the Synent Technologi
 This portfolio presents my journey as a Computer Science and Engineering student, my interests in software engineering and emerging technologies, and selected projects I have worked on.
 
 The website focuses on a clean visual hierarchy, responsive layouts, interactive CSS-driven components, and accessible navigation while keeping the implementation lightweight and dependency-free.
+<<<<<<< HEAD
 
 ## Screenshots
 
@@ -41,6 +42,8 @@ The website focuses on a clean visual hierarchy, responsive layouts, interactive
 
 ### Mobile view
 ![Mobile view](screenshots/08-mobile.jpg)
+=======
+>>>>>>> 863556b3b32bf30faf5ddbb8a97514ad65e30ad3
 
 ## Features
 
