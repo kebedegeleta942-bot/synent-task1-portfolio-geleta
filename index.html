@@ -193,7 +193,7 @@
 
     <section id="education" class="sec" aria-labelledby="h-education"><div class="wrap">
       <header class="sec-head reveal"><p class="eyebrow">04 · Education</p><h2 id="h-education">My learning path.</h2></header>
-      <div class="three"><article class="box reveal" style="--c:var(--amber)"><div class="box-in edu"><img src="assets/images/kolobo.webp" alt="Fincha Kolobo Primary School" loading="lazy"><p class="eyebrow">Grade 1–8</p><h3>Fincha Kolobo Primary School</h3><p class="muted">Where my journey began</p></div></article><article class="box reveal" style="--c:var(--violet)"><div class="box-in edu"><img src="assets/images/oda-sign.webp" alt="ODA Special Boarding School" loading="lazy"><p class="eyebrow">Grade 9–12</p><h3>ODA Special Boarding School</h3><p class="muted">Discovering my direction</p></div></article><article class="box reveal" style="--c:var(--accent)"><div class="box-in edu"><img src="assets/images/astu-gate.webp" alt="Adama Science and Technology University" loading="lazy"><p class="eyebrow">BSc · present</p><h3>Adama Science and Technology University</h3><p class="muted">Growing from a student into an engineer</p></div></article></div>
+      <div class="three"><article class="box reveal" style="--c:var(--amber)"><div class="box-in edu"><img src="assets/images/kolobo.webp" alt="Fincha Kolobo Primary School" loading="lazy"><p class="eyebrow">Grade 1–8</p><h3>Fincha Kolobo Primary School</h3><p class="muted">Where my journey began</p><p class="more" aria-hidden="true">Tap to view ⤢</p></div><button class="edu-open" popovertarget="edu-kolobo" aria-label="View Fincha Kolobo Primary School"></button></article><article class="box reveal" style="--c:var(--violet)"><div class="box-in edu"><img src="assets/images/oda-sign.webp" alt="ODA Special Boarding School" loading="lazy"><p class="eyebrow">Grade 9–12</p><h3>ODA Special Boarding School</h3><p class="muted">Discovering my direction</p><p class="more" aria-hidden="true">Tap to view ⤢</p></div><button class="edu-open" popovertarget="edu-oda" aria-label="View ODA Special Boarding School"></button></article><article class="box reveal" style="--c:var(--accent)"><div class="box-in edu"><img src="assets/images/astu-gate.webp" alt="Adama Science and Technology University" loading="lazy"><p class="eyebrow">BSc · present</p><h3>Adama Science and Technology University</h3><p class="muted">Growing from a student into an engineer</p><p class="more" aria-hidden="true">Tap to view ⤢</p></div><button class="edu-open" popovertarget="edu-astu" aria-label="View Adama Science and Technology University"></button></article></div>
     </div></section>
 
     <section id="contact" class="sec" aria-labelledby="h-contact"><div class="wrap">
@@ -227,6 +227,24 @@
     <p class="muted">Designed and developed the platform concept: service discovery, provider profiles, customer connections, booking workflows and a user-friendly interface.</p>
     <div class="gallery"><figure><img src="assets/images/ethio-servicehub-01-home-light.webp" alt="Ethio ServiceHub: Home page" loading="lazy"><figcaption>Home page</figcaption></figure><figure><img src="assets/images/ethio-servicehub-03-categories-light.webp" alt="Ethio ServiceHub: Categories" loading="lazy"><figcaption>Categories</figcaption></figure><figure><img src="assets/images/ethio-servicehub-13-providers.webp" alt="Ethio ServiceHub: Providers" loading="lazy"><figcaption>Providers</figcaption></figure><figure><img src="assets/images/ethio-servicehub-08-how-it-works.webp" alt="Ethio ServiceHub: How it works" loading="lazy"><figcaption>How it works</figcaption></figure></div>
     <p class="note">Screens use sample data.</p>
+  </div>
+  <div class="modal edu-modal" popover id="edu-kolobo" style="--c:var(--amber)" role="dialog" aria-labelledby="t-edu-kolobo">
+    <div class="modal-head"><h3 id="t-edu-kolobo">Fincha Kolobo Primary School</h3><button class="btn btn-ghost" popovertarget="edu-kolobo" popovertargetaction="hide">Close ✕</button></div>
+    <p class="eyebrow">Grade 1–8</p>
+    <img src="assets/images/kolobo.webp" alt="Fincha Kolobo Primary School" loading="lazy">
+    <p>Every journey has a beginning, and mine began at Fincha Kolobo Primary School. I spent some of the most important years of my childhood here, made unforgettable memories and took my first steps toward the future I dreamed of.</p>
+  </div>
+  <div class="modal edu-modal" popover id="edu-oda" style="--c:var(--violet)" role="dialog" aria-labelledby="t-edu-oda">
+    <div class="modal-head"><h3 id="t-edu-oda">ODA Special Boarding School</h3><button class="btn btn-ghost" popovertarget="edu-oda" popovertargetaction="hide">Close ✕</button></div>
+    <p class="eyebrow">Grade 9–12</p>
+    <img src="assets/images/oda-sign.webp" alt="ODA Special Boarding School" loading="lazy">
+    <p>Moving to ODA Special Boarding School was one of the most important turning points in my education. Living away from home helped me become more independent, responsible, disciplined and adaptable.</p>
+  </div>
+  <div class="modal edu-modal" popover id="edu-astu" style="--c:var(--accent)" role="dialog" aria-labelledby="t-edu-astu">
+    <div class="modal-head"><h3 id="t-edu-astu">Adama Science and Technology University</h3><button class="btn btn-ghost" popovertarget="edu-astu" popovertargetaction="hide">Close ✕</button></div>
+    <p class="eyebrow">BSc · present</p>
+    <img src="assets/images/astu-gate.webp" alt="Adama Science and Technology University" loading="lazy">
+    <p>I am a fourth-year Computer Science and Engineering student at ASTU. University has become a journey of discovering my capabilities, exploring my interests, learning from challenges and understanding the kind of engineer I want to become.</p>
   </div>
 </body>
 </html>
