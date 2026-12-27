@@ -10,12 +10,27 @@ Developed as **Task 1 — Personal Portfolio Website** for the Synent Technologi
 
 ---
 
+## Objective
+Create a single-page personal portfolio with HTML and CSS, with a header, About Me, Skills and Contact sections.
+
+## Steps performed
+1. Planned the sections and collected my photo, project descriptions and screenshots.
+2. Built the page structure with semantic HTML.
+3. Styled it with CSS Grid and Flexbox, then added flip cards, popups and a light/dark theme.
+4. Adjusted the layout for phones and tablets.
+5. Checked the page in the browser and published it on GitHub.
+
+## Tools used
+HTML, CSS, VS Code, Git, GitHub and a web browser.
+
+## Outcome
+A responsive one-page portfolio that presents my profile, skills, projects, education and contact details.
+
 ## Overview
 
 This portfolio presents my journey as a Computer Science and Engineering student, my interests in software engineering and emerging technologies, and selected projects I have worked on.
 
 The website focuses on a clean visual hierarchy, responsive layouts, interactive CSS-driven components, and accessible navigation while keeping the implementation lightweight and dependency-free.
-<<<<<<< HEAD
 
 ## Screenshots
 
@@ -42,8 +57,6 @@ The website focuses on a clean visual hierarchy, responsive layouts, interactive
 
 ### Mobile view
 ![Mobile view](screenshots/08-mobile.jpg)
-=======
->>>>>>> 863556b3b32bf30faf5ddbb8a97514ad65e30ad3
 
 ## Features
 
